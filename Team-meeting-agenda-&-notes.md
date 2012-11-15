@@ -1,6 +1,8 @@
 # Agenda
 Park here the items you'd like to discuss in the next team meeting:
-* new item
+* update on design & UI elements from our contractor
+* progress on performance metrics (Andrei can demo) 
+* discuss next steps
 
 # 11/1 team meeting notes
 Topcoat (Northstart + ThinSkin):
