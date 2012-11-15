@@ -1,8 +1,21 @@
 # Agenda
 Park here the items you'd like to discuss in the next team meeting:
-* update on design & UI elements from our contractor
-* progress on performance metrics (Andrei can demo) 
-* discuss next steps
+
+#11/15 team meeting notes
+Components design
+- adobe legal denied the contractor (missing a legal document to get vendor approved)
+- back to the drawing board
+- have another contractor set; could start next week, or the week after (thanksgiving)
+
+Next steps
+- need to define the scope of the project (e.g. page transitions, scrolling, animations, swiping)
+- list the UI metaphors that we want (swiping, sliding, scrolling), investigate how they are best implemented on each platform 
+- go through the sample apps, identify UI patterns that always come back, look at the options
+
+Goals for the sample apps:
+- ensure the usability of the toolkit, decent developer experience, clean code, etc.
+- performance comparable with native apps (we need to add a couple of apps there)
+- ensure we have the right UI metaphors (may need to look at more native apps)
 
 # 11/1 team meeting notes
 Topcoat (Northstart + ThinSkin):
