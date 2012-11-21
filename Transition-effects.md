@@ -17,3 +17,4 @@
 
 ##### Observations
 * remove android link outline on click / focus `-webkit-tap-highlight-color: rgba(0, 0, 0, 0);`
+* remove page flicker effect in android (seen in 2.2) when using css transforms `-webkit-backface-visibility: hidden;`
