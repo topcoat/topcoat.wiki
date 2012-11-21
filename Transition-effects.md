@@ -1,0 +1,11 @@
+# Page transitions, scrolling, animations, swiping
+
+### w/ CSS3 transforms & animations 
+
+#### CSS animations
+* http://caniuse.com/#feat=css-animation
+* Android 2.1+ & iOS 3.2+ 
+
+#### CSS transforms
+* http://caniuse.com/#search=transform
+* Android 2.1+ & iOS 3.2+
