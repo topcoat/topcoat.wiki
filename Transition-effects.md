@@ -14,3 +14,6 @@
 * website navigation hidden in the left
 * works on ios & android
 * http://db.tt/Fy3CCxpk
+
+##### Observations
+* remove android link outline on click / focus `-webkit-tap-highlight-color: rgba(0, 0, 0, 0);`
