@@ -1,43 +1,53 @@
-# Page transitions, scrolling, animations, swiping
 
-### w/ CSS3 transforms & animations 
+# Slide Menu
+* facebook-like sliding menu using translateX to move the content
+* libraries used: normalize.css, modernizr.js , fastclick.js , classList.js (fallback for browsers that do not support the classList API)
+```html
+<meta name=viewport content=width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1>
+```
 
-#### CSS animations
-* http://caniuse.com/#feat=css-animation
-* Android 2.1+ & iOS 3.2+ 
+### Tested on
+* Nexus One with Android 2.2
+* iPhone 4 (w/ ios 5.1.1)
+* iPod (w/ ios 4.2.1)
+* iPad 2
 
-#### CSS transforms
-* http://caniuse.com/#search=transform
-* Android 2.1+ & iOS 3.2+
+### Issues resolved
+*  Android 2.2 doesn't have `animation-fill-mode` which stops the animation at the last frame. Detected this with modernizr using 
+`Modernizr.csstransforms3d` android 2.2 returns false (this might need some tweaking as testing continues). Fallback using CSS:  when detecting the device after the animation ends the slideing div gets a CSS class with position absolute to keep the content to the right.
+* Link highlight in Android remained active in the same position although the content slided to the right. Removed this with
+`-webkit-tap-highlight-color: rgba(0, 0, 0, 0)`
+* Ocasional flickering of the div that slides to the right; solved with `-webkit-backface-visibility: hidden` and `-webkit-transform:translateZ(0)` 
 
-***
+### Known issues
+* Scrolling on Android currenly works better. I've tried to add `webkit-overflow-scrolling: touch` w/ `overflow: scroll` to enable native scrolling on iOS but that breaks the `z-index` of the menu hidden behind the content. This needs fixing.
 
-#### Demos
-* can be found in the /test/ folder
-* `slide-menu.html` website navigation hidden in the left (like facebook mobile but with transitions)
-* `swipe.html` swipe effect between different slides (like in a gallery)
-* I went with CSS transforms since they are supported on all the platforms
-* tested on iPhone 4, Android 2.2, iPod 3 (not on any win devices yet)
-* tl/dr the effects can be achieved with no library req; they work well, animations are smooth even on android 2.2
-* Effects can be achieved without dependencies (I included fastclick.js, Modernizr, and a pollyfil for classList for convenience)
+### Other
+* Observation: `position:absolute` slows down scrolling on iOS, should be avoided
+* classList can be removed, I added to simplify the code and it's only 1k 63 lines (uncompressed)
+* I have not tested on any Window Phone 
 
-##### iPhone 4 (w/ ios 5.1.1)
-* has native scrolling so that's a plus
-* everything works just as expected (like on dekstop)
 
-##### Nexus one (w/ android 2.2)
-* doesn't have animation-fill-mode (used to stop animation at last frame) so I had to include an extra class to keep that effect permanent
-* can't enable native scrolling with css (will have to choose a library)
-* flickering due to using css transforms this is fixable as I've noted in observations but while testing I saw that it still happens but it's not constant
+# Swipe
+* gallery swipeing
+* libraries used: normalize.css
+```html
+<meta name=viewport content=width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1>
+```
 
-##### iPod (w/ ios 4.2.1)
-* same as iphone all good except no native scrollin
+### Tested on 
+* Nexus One with Android 2.2
+* iPhone 4 with iOS 4.2
+* iPod 3rd gen
+* iPad 2
 
-***
+### Issues resolved
+* Android touch event coordinates are different than on iOS, in order to get the X coordinate for example you would have to do `coordinatesX = e.pageX || e.touches[0].pageX`
 
-##### Observations
-* fallback libraries https://github.com/bebraw/jswiki/wiki/Touch
-* remove android link outline on click / focus `-webkit-tap-highlight-color: rgba(0, 0, 0, 0);`
-* remove page flicker effect in android (seen in 2.2) when using css transforms `-webkit-backface-visibility: hidden;`
-* android touch event misbehaviour :( `e.pageX || e.touches[0].pageX` 
-* `webkit-overflow-scrolling: touch` w/ `overflow: scroll` on a div to enable native scrolling
+### Known issues
+* Slides do not move on `touchmove` events
+* The swipe needs to give a more proper feedback to the user when he has reached the end of the gallery
+
+### Other
+* Overall smoothness is greatly improved if all the pictures have their width/height properly set
+* I have not tested on any Window Phone 
