@@ -1,4 +1,3 @@
-
 # Slide Menu
 * facebook-like sliding menu using translateX to move the content
 * libraries used: normalize.css, modernizr.js , fastclick.js , classList.js (fallback for browsers that do not support the classList API)
@@ -29,7 +28,7 @@
 
 
 # Swipe
-* gallery swipeing
+* gallery swipeing using translateX to move the content
 * libraries used: normalize.css
 ```html
 <meta name=viewport content=width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1>
