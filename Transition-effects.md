@@ -50,3 +50,15 @@
 ### Other
 * Overall smoothness is greatly improved if all the pictures have their width/height properly set
 * I have not tested on any Window Phone 
+
+### Using media queries in javascript
+```js
+var result = window.matchMedia('(min-width: 500px)');
+result.matches // true if width > 500px
+
+function onOrientationChange(mql) {
+	var isLandscape = mql.matches;
+}
+var mql = window.matchMedia("(orientation: landscape)");
+mql.addListener(onOrientationChange)
+```
