@@ -20,6 +20,7 @@
 
 ### Known issues
 * Scrolling on Android currenly works better. I've tried to add `webkit-overflow-scrolling: touch` w/ `overflow: scroll` to enable native scrolling on iOS but that breaks the `z-index` of the menu hidden behind the content. This needs fixing.
+* Trackball navigation on Nexus doesn't work 
 
 ### Other
 * Observation: `position:absolute` slows down scrolling on iOS, should be avoided
