@@ -25,6 +25,7 @@
 ### Other
 * Observation: `position:absolute` slows down scrolling on iOS, should be avoided
 * classList can be removed, I added to simplify the code and it's only 1k 63 lines (uncompressed)
+* On Android fastclick.js propagates to the next pages causing an unwanted click event to happen
 * I have not tested on any Window Phone 
 
 
