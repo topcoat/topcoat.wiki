@@ -1,4 +1,4 @@
-
+---
 # Slide Menu
 * facebook-like sliding menu using translateX to move the content
 * libraries used: normalize.css, modernizr.js , fastclick.js , classList.js (fallback for browsers that do not support the classList API)
@@ -18,13 +18,14 @@
 * Link highlight in Android remained active in the same position although the content slided to the right. Removed this with
 `-webkit-tap-highlight-color: rgba(0, 0, 0, 0)`
 * Ocasional flickering of the div that slides to the right; solved with `-webkit-backface-visibility: hidden` and `-webkit-transform:translateZ(0)` 
+* Fixed scrolling on iOS, you shouldn't place a fixed positioned element inside a div that is supposed to scroll. **Bug:** Scrolling on Android currenly works better. I've tried to add `webkit-overflow-scrolling: touch` w/ `overflow: scroll` to enable native scrolling on iOS but that breaks the `z-index` of the menu hidden behind the content. This needs fixing.
 
 ### Known issues
-* Scrolling on Android currenly works better. I've tried to add `webkit-overflow-scrolling: touch` w/ `overflow: scroll` to enable native scrolling on iOS but that breaks the `z-index` of the menu hidden behind the content. This needs fixing.
-* Trackball navigation on Nexus doesn't work 
+* Trackball navigation on Nexus doesn't work (just scrolling up and down but no menu selection)
 
 ### Other
 * Observation: `position:absolute` slows down scrolling on iOS, should be avoided
+* `-webkit-transform:translateZ(0);` on a scrolling div is a bad idea, it causes lag in the scroll experience
 * classList can be removed, I added to simplify the code and it's only 1k 63 lines (uncompressed)
 * On Android fastclick.js propagates to the next pages causing an unwanted click event to happen
 * I have not tested on any Window Phone 
