@@ -1,3 +1,4 @@
+
 # Slide Menu
 * facebook-like sliding menu using translateX to move the content
 * libraries used: normalize.css, modernizr.js , fastclick.js , classList.js (fallback for browsers that do not support the classList API)
