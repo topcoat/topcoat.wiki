@@ -13,3 +13,4 @@
 
 # Nice to have
 - Slowy, Throttle or the Network Conditioner found in Mac OS X 10.7 simulate slow connections
+- https://github.com/scottjehl/picturefill Picture polyfill serve appropriate image sizes based on screen
