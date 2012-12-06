@@ -10,3 +10,6 @@
 # Optimise
 - http://gent.ilcore.com/2012/04/optimizing-with-timeline-panel.html
 - http://gent.ilcore.com/2011/08/finding-memory-leaks.html
+
+# Nice to have
+- Slowy, Throttle or the Network Conditioner found in Mac OS X 10.7 simulate slow connections
