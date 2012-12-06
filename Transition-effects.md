@@ -21,6 +21,7 @@
 * Fixed scrolling on iOS, you shouldn't place a fixed positioned element inside a div that is supposed to scroll. **Bug:** Scrolling on Android currenly works better. I've tried to add `webkit-overflow-scrolling: touch` w/ `overflow: scroll` to enable native scrolling on iOS but that breaks the `z-index` of the menu hidden behind the content. This needs fixing.
 
 ### Known issues
+* Windows phone doesn't have animation-duration, and the demo is broken
 * Trackball navigation on Nexus doesn't work (just scrolling up and down but no menu selection)
 
 ### Other
@@ -28,7 +29,6 @@
 * `-webkit-transform:translateZ(0);` on a scrolling div is a bad idea, it causes lag in the scroll experience
 * classList can be removed, I added to simplify the code and it's only 1k 63 lines (uncompressed)
 * On Android fastclick.js propagates to the next pages causing an unwanted click event to happen
-* I have not tested on any Window Phone 
 
 
 # Swipe
@@ -48,12 +48,12 @@
 * Android touch event coordinates are different than on iOS, in order to get the X coordinate for example you would have to do `coordinatesX = e.pageX || e.touches[0].pageX`
 
 ### Known issues
+* Windows phone doesn't recognise touchstart/move/end events
 * Slides do not move on `touchmove` events
 * The swipe needs to give a more proper feedback to the user when he has reached the end of the gallery
 
 ### Other
 * Overall smoothness is greatly improved if all the pictures have their width/height properly set
-* I have not tested on any Window Phone 
 
 ### Using media queries in javascript
 ```js
