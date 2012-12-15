@@ -40,7 +40,7 @@
 
 ### Tested on 
 * Nexus One with Android 2.2
-* iPhone 4 with iOS 4.2
+* iPhone 4 with iOS 5.1
 * iPod 3rd gen
 * iPad 2
 
@@ -54,6 +54,19 @@
 
 ### Other
 * Overall smoothness is greatly improved if all the pictures have their width/height properly set
+
+# Scroll
+* added a demo with a side scrolling menu
+### Tested on 
+* Nexus One with Android 2.2 && Chrome on Android 4.0 
+* iPhone 4 with iOS 5.1
+* iPod 3rd gen
+* iPad 2
+
+### Known issues
+* Android 2.2 interprets overflow:scroll as overflow hidden. What I did was to set height to `auto` and set any other elements to `overflow:hidden height:100%` when the menu is visible. This way you can scroll on the page only as much as the height of the menu.
+* On iOS you have overflow:scroll. If you add `webkit-overflow-scrolling: touch` (which is supposed to simulate native scrolling and inertia) it makes the interface feel broken because you can drag the menu in any direction even if the overflow of the div is on the X axis.
+
 
 ### Using media queries in javascript
 ```js
