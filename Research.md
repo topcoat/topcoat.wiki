@@ -7,6 +7,9 @@
 - https://developers.google.com/speed/pagespeed/insights# PageSpeed online (with mobile support)
 - http://gent.ilcore.com/2011/05/how-web-page-loads.html
 
+# Transitions
+- http://blog.alexmaccaw.com/css-transitions
+
 # Optimise
 - http://gent.ilcore.com/2012/04/optimizing-with-timeline-panel.html
 - http://gent.ilcore.com/2011/08/finding-memory-leaks.html
