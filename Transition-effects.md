@@ -46,6 +46,7 @@
 
 ### Issues resolved
 * Android touch event coordinates are different than on iOS, in order to get the X coordinate for example you would have to do `coordinatesX = e.pageX || e.touches[0].pageX`
+* **Android 4.0.4** using touchmove && transition duration on the same element introduces a lot of jank (animation is slow, laggy, bad ux). To solve this set transitionDuration to 0 on `touchStart` and set it back on your preferred value on `touchEnd`.
 
 ### Known issues
 * Windows phone doesn't recognise touchstart/move/end events
