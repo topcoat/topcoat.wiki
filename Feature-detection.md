@@ -1,5 +1,3 @@
-## Feature detection
-
 Not pretty but a necessity since lack of feature might break an app. I will keep track of such features that need to be detected.
 
 ### Android **2.x**
