@@ -8,6 +8,8 @@ This page describes the engineering practices for TopCoat. This is an evolving d
 Frequent releases are the best way to show steady progress. TopCoat is a release-driven project, not a feature-driven one (meaning we don't stop a release because feature X does not make it; it will most likely make it in the next release).
 We plan to have a point release every month. 
 
+# Development #
+
 Feature development is done in feature branches, and merged to the mainline when ready (meaning tested). Merges are done using pull requests. Each change need to be reviewed by at least one other peer. The code review process is done using github's pull request mechanism.
 
 gh-pages follows master (merges will be automatic, no need to commit in gh-pages ever)
