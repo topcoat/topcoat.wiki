@@ -21,3 +21,5 @@ While there's little TopCoat can do for the former, it can certainly address the
 
 # Performance issues out of scope for TopCoat
 
+# Measuring performance
+Measuring performance will be at the core of TopCoat engineering efforts. We'll have a framework to run performance tests in place, a way to store performance results "in the cloud", and we'll try to measure everything than can be measured on each platform.
