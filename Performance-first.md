@@ -17,6 +17,7 @@ While there's little TopCoat can do for the former, it can certainly address the
 * Perceived page load time
 
 # Performance issues that TopCoat might try to address (at least partially)
+* Resource loading? 
 
 # Performance issues out of scope for TopCoat
 
