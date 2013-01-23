@@ -15,7 +15,7 @@ Web applications today are often perceived to be slower than native applications
 
 # Performance issues that TopCoat might try to address (at least partially)
 
-* Resource loading? 
+* Resource loading
 
 # Performance issues out of scope for TopCoat
 
