@@ -4,18 +4,27 @@ Web applications today are often perceived to be slower than native applications
 
 # Performance issues that TopCoat plans to address
 
-* Perceived delay on click vs touch events
-* Gesture responsiveness  
+* Reactiveness to touch/interaction 
+* Accurate gesture mapping 
 * State transitions
+* Scrolling as smooth as native
 * Scrolling parts of the application across devices (e.g. on Android 2.2)
 * Sliding menus (smooth transition effects)
+* Animations should be fast and use easing to smooth them out (Penner equations in CSS? http://matthewlein.com/ceaser/)
+* Transitions between pages
 * Swipe effect
+* Gallery views load pattern
 * Infinite list scrolling
-* Perceived page load time
+* Display redraw (orientation change?)
+* Complex/rich TableViews don’t glitch or lag on scroll
+* Prefetched pagination
+* Avoidance of FOUC (Webfonts http://www.typotheque.com/webfonts/FOUC)
+* Transition/clipping glitch workarounds (http://tumble.sneak.co.nz/post/928998513/fixing-the-background-bleed  AND http://stackoverflow.com/questions/11924986/animating-a-div-with-javascript-renders-artifacts-on-chrome/12023155#12023155)
 
 # Performance issues that TopCoat might try to address (at least partially)
 
 * Resource loading
+* Perceived page load time / application start-up time
 
 # Performance issues out of scope for TopCoat
 
