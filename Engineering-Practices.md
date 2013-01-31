@@ -3,7 +3,15 @@ This page describes the engineering practices for TopCoat. This is an evolving d
 # Guiding principles #
 * Performance first
 * Framework agnostic
-* TBD: design principles
+
+# Design principles
+* Content is king. Our UI is not content.
+* We want to be good OS Citizens while still retaining our identity. 
+* Our UI Framework should accelerate design, not restrict it.
+* We should be able to convey human, without literally showing our heart.
+* We want to be clean and simple without sacrificing being clear.
+* TopCoat’s form not only follows function, it communicates it in an honest way.  
+* We love our craft and it should be apparent in the quality of our UI.
 
 # Release philosophy #
 Frequent releases are the best way to show steady progress. TopCoat is a release-driven project, not a feature-driven one (meaning we don't stop a release because feature X does not make it; it will most likely make it in the next release).
