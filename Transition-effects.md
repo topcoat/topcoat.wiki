@@ -70,6 +70,13 @@
 * Android 2.2 interprets overflow:scroll as overflow hidden. What I did was to set height to `auto` and set any other elements to `overflow:hidden height:100%` when the menu is visible. This way you can scroll on the page only as much as the height of the menu. It works but it's not true scrolling.
 * On iOS you have overflow:scroll. If you add `webkit-overflow-scrolling: touch` (which is supposed to simulate native scrolling and inertia) it makes the interface feel broken because you can drag the menu in any direction even if the overflow of the div is on the X axis. It works but it lacks native scrolling.
 
+# Infinite scrolling
+* Tested on Android 2.x, 4.0.x, 4.2.1, and iOS
+
+### Known issues
+* On android 2.2 appending a lot of elements very fast makes the document height increase to numbers greater than they actually are. A delay is necessary.
+* On android 4.x appending a lot of elements to the DOM (in my case 12 `li` elements with images) makes rendering them for the first time slow. Scrolling is greatly improved if fewer elements are added more often. This is best to optimise with Chrome dev tools for android in the `frame view`
+* On android there is no native way to implement native pull to refresh behaviour (e.g. on iOS using `webkit-overflow-scrolling: touch` would make it possible to return negative scrolling amounts and therefor you can capture these events.)
 
 
 ### Using media queries in javascript
