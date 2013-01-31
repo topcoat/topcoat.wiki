@@ -71,9 +71,24 @@
 * On iOS you have overflow:scroll. If you add `webkit-overflow-scrolling: touch` (which is supposed to simulate native scrolling and inertia) it makes the interface feel broken because you can drag the menu in any direction even if the overflow of the div is on the X axis. It works but it lacks native scrolling.
 
 # Infinite scrolling
-* Tested on Android 2.x, 4.0.x, 4.2.1, and iOS
+* Tested on Android 4.2 and iOS
+* It detects when the user scrolled all the way down to the bottom of the list and loads up more elements
+* It detects when the users swipes down for updates (only in android for now)
+
+### Issues resolved
+* `overflow:scroll` works on both devices, calculating when the user scrolled all the way to to bottom is done 
+by computing the sum between 
+
+    var pageHeight = document.documentElement.clientHeight;
+
+    var scrollPosition = content.pageYOffset || content.offsetTop;
+
+Which has to equal to the document height.
+* There is no elastic scrolling on android. To achieve the "pull to update" effect I have added event listeners for `touchstart` and `touchmove` and checked to see if the Y scroll position is 0 => user wants to pull for updates and not scroll.
+* using overflow scroll on a div has better performance than scrolling the entire viewport (tested using frame view in chrome for android developer tools).
 
 ### Known issues
+* On android there are performance issues with scrolling very fast through the list especially if this is the first time the elements get rendered. Disabling images in the lists does not improve performance. There needs to be a small, fixed number of elements that get replaced(cycled) as the users scrolls through to assure a smooth experience.
 * On android 2.2 appending a lot of elements very fast makes the document height increase to numbers greater than they actually are. A delay is necessary.
 * On android 4.x appending a lot of elements to the DOM (in my case 12 `li` elements with images) makes rendering them for the first time slow. Scrolling is greatly improved if fewer elements are added more often. This is best to optimise with Chrome dev tools for android in the `frame view`
 * On android there is no native way to implement native pull to refresh behaviour (e.g. on iOS using `webkit-overflow-scrolling: touch` would make it possible to return negative scrolling amounts and therefor you can capture these events.)
