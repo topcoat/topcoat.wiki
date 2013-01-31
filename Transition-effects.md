@@ -93,6 +93,8 @@ Which has to equal to the document height.
 * On android 4.x appending a lot of elements to the DOM (in my case 12 `li` elements with images) makes rendering them for the first time slow. Scrolling is greatly improved if fewer elements are added more often. This is best to optimise with Chrome dev tools for android in the `frame view`
 * On android there is no native way to implement native pull to refresh behaviour (e.g. on iOS using `webkit-overflow-scrolling: touch` would make it possible to return negative scrolling amounts and therefor you can capture these events.)
 
+### Install for android only as a PhoneGap Build
+![Install QR Code](https://chart.googleapis.com/chart?chs=116x116&cht=qr&chl=http://build.phonegap.com/apps/277311/install/?qr_key=P7f9pfYpCEHqXsyqvRfx&chld=L|1&choe=UTF-8)
 
 ### Using media queries in javascript
 ```js
