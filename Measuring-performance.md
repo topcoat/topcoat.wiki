@@ -24,7 +24,7 @@ Now that we know how to measure performance data, the next question is how to in
 Telemetry tests are designed to work on a set of pages, described in a json file. The test framework will load each page (and call `WillNavigateToPage` and `DidNavigateToPage` before/after it navigates to the page - see page_runner.py for more details). After the browsers loads the page (actually, when `document.readyState` is `interactive` or `complete` - see function `WaitForDocumentReadyStateToBeInteractiveOrBetter` in  `inspector_backend.py`), it starts to execute the _Actions_ declared for that page in the json file. 
 
 An action is a subclass of `PageAction` (`page_action.py` - see for example `ScrollingAction` in `scrolling_action.py`), which can interact with the page and wait for the completeness of certain actions it triggers.Before running an action, the framework will call the `WillRunAction` method of the benchmark, and after it's loaded is will call `DidRunAction`. This is when the benchmark can starting the measurement and collect the data back. This is how it's done in `smoothness_benchmark.py`. 
-For precise measurements, the start and stop needs to actually be done from inside the page using the js injected by the action - see `scrolling_action.py` for an example. 
+For precise measurements, the start and stop needs to actually be done from inside the page using the js injected by the action - see `scrolling_action.py` for an example. There is also a mechanism to pass pre/post javascript code to an action - the method `BindMeasurementJavaScript`. You can see it at work in `SmoothnessMeasurement` (inside `BindToAction`, where they hook some js to start/stop rendering stats collection to the scroll action).
 
 ## Using telemetry for TopCoat
 
