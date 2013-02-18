@@ -18,7 +18,11 @@ To measure performance using the timeline API, a telemetry benchmark needs to ca
 
 To measure data using Chromium's rendering benchmark system for GPU, the browser needs to be starte with some special flags: `--enable-gpu-benchmarking` and `--enable-threaded-compositing` (`SmoothnessBenchmark` does this automatically for you - look for `CustomizeBrowserOptions`). When started with the `--enable-gpu-benchmarking` flag, the browser exposes a global called `window.chrome.gpuBenchmarking`, which exposes the actual data in a property called `renderingStats`. Look at `SmoothnessBenchmark` (in `smoothness_benchmark.py`) to see it in action; it's also described [here](http://www.chromium.org/developers/design-documents/rendering-benchmarks)
 
+Now that we know how to measure performance data, the next question is how to interact with the page from the test, and how to measure only the interaction that we need to measure. The answer is: _Actions_. 
+Telemetry tests are designed to work on a set of pages, described in a json file. The test framework will load each page (and call `WillNavigateToPage` and `DidNavigateToPage` before/after it navigates to the page - see page_runner.py for more details). After the browsers loads the page (actually, when `document.readyState` is `interactive` or `complete` - see function `WaitForDocumentReadyStateToBeInteractiveOrBetter` in  `inspector_backend.py`), it starts to execute the _Actions_ declared for that page in the json file. 
 
+An action is a subclass of `PageAction` (`page_action.py` - see for example `ScrollingAction` in `scrolling_action.py`), which can interact with the page and wait for the completeness of certain actions it triggers.Before running an action, the framework will call the `WillRunAction` method of the benchmark, and after it's loaded is will call `DidRunAction`. This is when the benchmark can starting the measurement and collect the data back. This is how it's done in `smoothness_benchmark.py`. 
+For precise measurements, the start and stop needs to actually be done from inside the page using the js injected by the action - see `scrolling_action.py` for an example. 
 
 ## Using telemetry for TopCoat
 
