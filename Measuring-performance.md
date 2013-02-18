@@ -16,5 +16,10 @@ There are two ways the telemetry tests measure performance: by using the Timelin
 
 To measure performance using the timeline API, a telemetry benchmark needs to call `tab.StartTimelineRecording()` before performing the action to be measured, and `tab.StopTimelineRecording()` when that action is complete. The events received between these two calls are recorded into `tab.timeline_model.GetAllEvents()`. `LoadingBenchmark` is the best example for this kind of testing. It starts collecting timeline data on the `WillNavigateToPage` notification, and ends it when `onLoad` DOM event is received. The events are then processed to calculate the benchmark metrics. 
 
-To measure data using Chromium's rendering benchmark system for GPU, the browser needs to be starte with some special flags: `--enable-gpu-benchmarking` and `--enable-threaded-compositing` (`SmoothnessBenchmark` does this automatically for you - look for `CustomizeBrowserOptions`). When started with the `--enable-gpu-benchmarking` flag, the browser exposes a global called `window.chrome.gpuBenchmarking`, which exposes the actual data in a property called `renderingStats`.
+To measure data using Chromium's rendering benchmark system for GPU, the browser needs to be starte with some special flags: `--enable-gpu-benchmarking` and `--enable-threaded-compositing` (`SmoothnessBenchmark` does this automatically for you - look for `CustomizeBrowserOptions`). When started with the `--enable-gpu-benchmarking` flag, the browser exposes a global called `window.chrome.gpuBenchmarking`, which exposes the actual data in a property called `renderingStats`. Look at `SmoothnessBenchmark` (in `smoothness_benchmark.py`) to see it in action; it's also described [here](http://www.chromium.org/developers/design-documents/rendering-benchmarks)
 
+
+
+## Using telemetry for TopCoat
+
+TBD - working on it
