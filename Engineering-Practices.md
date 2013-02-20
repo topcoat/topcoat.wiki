@@ -3,6 +3,9 @@ This page describes the engineering practices for TopCoat. This is an evolving d
 # Guiding principles #
 * Performance first
 * Framework agnostic
+* Content Focused
+* Customizable
+* Toolable
 
 # Design principles
 * Content is king. Our UI is not content.
@@ -46,7 +49,6 @@ TBD
 
 # Pull request checklist #
 TBD
-
 
 
 
