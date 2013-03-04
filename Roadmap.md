@@ -1,3 +1,7 @@
+## Establish project dev architecture
+
+[https://github.com/topcoat/topcoat/issues?milestone=16&state=open](https://github.com/topcoat/topcoat/issues?milestone=16&state=open)
+
 ## Customer discovery meetings
 
 [https://github.com/topcoat/topcoat/issues?milestone=6&state=open](https://github.com/topcoat/topcoat/issues?milestone=6&state=open)
@@ -23,7 +27,4 @@
 
 Creation of demo mobile app for wrapping with PhoneGap to test/demonstrate TopCoat performance
 
-## Establish project dev architecture
-
-[https://github.com/topcoat/topcoat/issues?milestone=16&state=open](https://github.com/topcoat/topcoat/issues?milestone=16&state=open)
 
