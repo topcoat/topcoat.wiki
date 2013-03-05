@@ -7,8 +7,10 @@ Table of Contents
 -----------------
 1. [Approach](#approach)
 2. [Whitespace](#whitespace)
-3. [Selectors](#selectors)
-4. [Comments](#comments)
+3. [Format](#format)
+4. [Selectors](#selectors)
+5. [Comments](#comments)
+6. [Layout](#layout)
 4. [Research](#research)
 
 ---
@@ -32,9 +34,7 @@ help us get it right.
 
 Use [consistent](#2) whitespace.
 
-* Separate selector from bracket with one space
 * Soft tabs of four spaces
-* Separate property from value with one space after the `:`
 
 ```css
     .btn {
@@ -44,8 +44,43 @@ Use [consistent](#2) whitespace.
 
 ---
 
+<a name="#format"></a>
+3. Format
+---------
+* One selector per line
+* Use one space between selector and first bracket
+* Use one space between property and value after `:`
+* Always add a semicolon after property value
+* Use double quotes
+* Do not specify units for a zero value
+* Include a space after each comma in a comma separated property list
+* Separate each ruleset by an empty line
+
+```css
+
+selector-1,
+.selector-2 {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    display: block;
+    font-family: helvetica, arial, sans-serif;
+    color: #333;
+    background: #fff;
+    background: linear-gradient(#fff, rgba(0, 0, 0, 0.8));
+}
+
+.selector-a,
+.selector-b {
+    padding: 10px;
+}
+
+```
+
+---
+
 <a name="#selectors"></a>
-3. Selectors
+4. Selectors
 ------------
 
 TopCoat is designed to be modular and component focused. The styles are created to be
@@ -180,6 +215,67 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
         border: 1px solid #666;
     }
 
+```
+
+---
+
+Property Order
+--------------
+
+Property order should be in [structural](#2) order of importance.
+
+```css
+
+.selector {
+    /* Positioning */
+    position: absolute;
+    z-index: 10;
+
+    /* Display & Box Model */
+    display: inline-block;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    border: 10px solid #333;
+    margin: 10px;
+
+    /* Visual styles */
+    background: #000;
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 16px;
+    text-align: right;
+
+    /* Vendor prefixed styles */
+    -webkit-user-select: none;
+}
+
+```
+
+---
+
+Layout
+------
+Layout should be handled by a layout specific class. You should not mix layout and
+visual styling in one class definition.
+
+```css
+.topcoat-header--dark {
+    background: #c6c8c8;
+}
+
+/* ... Layout section */
+
+.span-3 {
+    width: 33.333%
+}
+
+```
+
+```html
+    <header class="topcoat-header--dark"></header>
 ```
 
 ---
