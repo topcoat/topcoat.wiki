@@ -82,32 +82,32 @@ as portable as possibe while keeping performance as the top goal.
      * Base reset components
      */
 
-    // Component
+    /* Component */
     .button-group
 
-    // Component Modifier
+    /* Component Modifier */
     .button-group--large
 
-    // Subcomponent
+    /* Subcomponent */
     .button-group_button
 
-    // Subcomponent Modifier
+    /* Subcomponent Modifier */
     .button-group_button--quite
 
     /*
      * Themed components
      */
 
-    // Component
+    /* Component */
     .topcoat-button-group
 
-    // Component Modifier
+    /* Component Modifier */
     .topcoat-button-group--large
 
-    // Subcomponent
+    /* Subcomponent */
     .topcoat-button-group_button
 
-    // Subcomponent Modifier
+    /* Subcomponent Modifier */
     .topcoat-button-group_button--cta
 
 ```
