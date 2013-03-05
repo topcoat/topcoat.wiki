@@ -42,11 +42,40 @@ TopCoat is designed to be modular and component focused. The styles are created 
 as portable as possibe while keeping performance as the top goal.
 
 * Do not use IDs, ever ( portability )
-* Do not use tag selectors, ever ( reserve this for user defined resets )
-* Do not overqualify
-* Use class names
-* Use a component based naming convention
+```css
 
+    // NO
+    #header {
+        position: absolute;
+    }
+
+```
+
+* Do not use tag selectors, ever ( reserve this for user defined resets )
+```css
+    // NO
+    ul li {
+        color: blue;
+    }
+```
+
+* Do not overqualify
+```css
+    // NO
+    ul li.button.large.blue {
+        background: salmon;
+    }
+```
+
+* Use class names
+```css
+    // YES
+    .list-item {
+        border: 1px solid #666;
+    }
+```
+
+* Use a component based naming convention
 ```css
 
     /*
