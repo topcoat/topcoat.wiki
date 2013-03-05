@@ -18,7 +18,7 @@ Table of Contents
 1. Approach
 -----------
 
-This coding guide is based off of [8][listening](#8) to some of the smartest people in the industry.
+This coding guide is based off of [listening](#research) to some of the smartest people in the industry.
 It focuses on making performant, consistent, scalable and maintainable CSS.
 We all have our opinions and preferences, but have tried our best to put those aside
 to benefit the greater good with the current data at hand. This is a living document
