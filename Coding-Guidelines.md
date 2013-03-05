@@ -14,7 +14,7 @@ Table of Contents
 
 ---
 
-<a name="#approach"></a>
+<a name="approach"></a>
 1. Approach
 -----------
 
@@ -27,7 +27,7 @@ help us get it right.
 
 ---
 
-<a name="#whitespace"></a>
+<a name="whitespace"></a>
 2. Whitespace
 -------------
 
@@ -43,7 +43,7 @@ Use [consistent](#2) whitespace.
 
 ---
 
-<a name="#format"></a>
+<a name="format"></a>
 3. Format
 ---------
 * One selector per line
@@ -78,14 +78,14 @@ selector-1,
 
 ---
 
-<a name="#selectors"></a>
+<a name="selectors"></a>
 4. Selectors
 ------------
 
 TopCoat is designed to be modular and component focused. The styles are created to be
 as portable as possibe while keeping performance as the top goal.
 
-* Do not use IDs, ever ( portability )
+* Do not use IDs, ever to increase [portability](#5)
 ```css
     /* NO */
     #header {
@@ -94,7 +94,7 @@ as portable as possibe while keeping performance as the top goal.
 
 ```
 
-* Do not use tag selectors, ever ( reserve this for user defined resets )
+* Do not use tag selectors, ever to increase [portability](#5) and it can impact [performance](#1) _*see over qualified_
 ```css
     /* NO */
     header {
@@ -102,7 +102,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Do not overqualify for [performance](#1)
+* Do not over qualify selectors because it impacts [performance](#1)
 ```css
     /* NO */
     ul li.button.large.blue {
@@ -110,7 +110,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use class names
+* Use class names for specificity to increase [performance](#1)
 ```css
     /* YES */
     .list-item {
@@ -157,7 +157,7 @@ as portable as possibe while keeping performance as the top goal.
 
 ---
 
-<a name="#comments"></a>
+<a name="comments"></a>
 5. Comments
 --------
 
@@ -187,9 +187,10 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
     .topcoat-button {
        background-color: #595b5b;
     }
-        .topcoat-button:active {
-            background-color: #404141;
-        }
+
+    .topcoat-button:active {
+        background-color: #404141;
+    }
 
 
     /*
@@ -218,7 +219,7 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
 
 ---
 
-<a name="#property-order"></a>
+<a name="property-order"></a>
 6. Property Order
 -----------------
 
@@ -257,7 +258,7 @@ Property order should be in [structural](#2) order of importance.
 ---
 
 
-<a name="#layout"></a>
+<a name="layout"></a>
 7. Layout
 ------
 Layout should be handled by a layout specific class. You should not mix layout and
@@ -282,27 +283,27 @@ visual styling in one class definition.
 
 ---
 
-<a name="#research"></a>
+<a name="research"></a>
 8. Research
 --------
 
 By importance of inclusion:
 
-<a name="#1"></a>
+<a name="1"></a>
 * [1][Github CSS performance](https://vimeo.com/54990931)
 <a name="2"></a>
 * [2][Idiomatic CSS](https://github.com/necolas/idiomatic-css)
-<a name="#3"></a>
+<a name="3"></a>
 * [3][SUIT CSS component methodology](https://github.com/necolas/suit)
-<a name="#4"></a>
+<a name="4"></a>
 * [4][KSS style comments](https://github.com/kneath/kss)
-<a name="#5"></a>
+<a name="5"></a>
 * [5][CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
-<a name="#6"></a>
+<a name="6"></a>
 * [6][CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
-<a name="#7"></a>
+<a name="7"></a>
 * [7][CSSLint](https://github.com/stubbornella/csslint)
-<a name="#8"></a>
+<a name="8"></a>
 * [8][RECESS](http://twitter.github.com/recess/)
-<a name="#9"></a>
+<a name="9"></a>
 * [9][Styleguide Reference list](http://css-tricks.com/css-style-guides/)
