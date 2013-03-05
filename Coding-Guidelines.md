@@ -124,7 +124,8 @@ as portable as possibe while keeping performance as the top goal.
     /*
      * Base reset components
      * Use the naming convention:
-     * {component}-{name}_{subcomponent}--{modifier}
+     * {component}-{name}__{subcomponent}--{modifier}
+     * 
      */
 
     /* Component */
@@ -134,15 +135,15 @@ as portable as possibe while keeping performance as the top goal.
     .button-group--large
 
     /* Subcomponent */
-    .button-group_button
+    .button-group__button
 
     /* Subcomponent Modifier */
-    .button-group_button--quite
+    .button-group__button--quite
 
     /*
      * Themed components
      * Use the naming convention:
-     * {theme}-{component}-{name}_{subcomponent}--{modifier}
+     * {theme}-{component}-{name}__{subcomponent}--{modifier}
      */
 
     /* Component */
@@ -152,10 +153,10 @@ as portable as possibe while keeping performance as the top goal.
     .topcoat-button-group--large
 
     /* Subcomponent */
-    .topcoat-button-group_button
+    .topcoat-button-group__button
 
     /* Subcomponent Modifier */
-    .topcoat-button-group_button--cta
+    .topcoat-button-group__button--cta
 
 ```
 
