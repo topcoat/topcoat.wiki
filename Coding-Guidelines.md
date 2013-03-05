@@ -118,7 +118,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use OOCSS naming [conventions](#3)
+* Use component oriented naming [conventions](#3)
 ```css
 
     /*
