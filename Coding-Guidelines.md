@@ -45,8 +45,43 @@ as portable as possibe while keeping performance as the top goal.
 * Do not use tag selectors, ever ( reserve this for user defined resets )
 * Do not overqualify
 * Use class names
-* Follow the
+* Use a component based naming convention
 
+```css
+
+    /*
+     * Base reset components
+     */
+
+    // Component
+    .button-group
+
+    // Component Modifier
+    .button-group--large
+
+    // Subcomponent
+    .button-group_button
+
+    // Subcomponent Modifier
+    .button-group_button--quite
+
+    /*
+     * Themed components
+     */
+
+    // Component
+    .topcoat-button-group
+
+    // Component Modifier
+    .topcoat-button-group--large
+
+    // Subcomponent
+    .topcoat-button-group_button
+
+    // Subcomponent Modifier
+    .topcoat-button-group_button--cta
+
+```
 
 Research by importance of inclusion:
 * [Github CSS performance](https://vimeo.com/54990931)
