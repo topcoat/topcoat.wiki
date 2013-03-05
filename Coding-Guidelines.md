@@ -3,7 +3,10 @@
 CSS
 ===
 
-[[_TOC_]]
+Table of Contents
+-----------------
+1. [[Approach|#appraoch]]
+2. [[Whitespace|#whitespace]]
 
 Approach
 ----------------
@@ -24,17 +27,19 @@ Whitespace
 * Soft tabs of four spaces
 * Separate property from value with one space after the `:`
 
+```css
     .btn {
         background: #fff;
     }
+```
 
 Research by importance of inclusion:
-[Github CSS performance](https://vimeo.com/54990931)
-[Idiomatic CSS](https://github.com/necolas/idiomatic-css)
-[SUIT CSS component methodology](https://github.com/necolas/suit)
-[KSS style comments](https://github.com/kneath/kss)
-[CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
-[CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
-[CSSLint](https://github.com/stubbornella/csslint)
-[RECESS](http://twitter.github.com/recess/)
-[Styleguide Reference list](http://css-tricks.com/css-style-guides/)
+* [Github CSS performance](https://vimeo.com/54990931)
+* [Idiomatic CSS](https://github.com/necolas/idiomatic-css)
+* [SUIT CSS component methodology](https://github.com/necolas/suit)
+* [KSS style comments](https://github.com/kneath/kss)
+* [CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
+* [CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
+* [CSSLint](https://github.com/stubbornella/csslint)
+* [RECESS](http://twitter.github.com/recess/)
+* [Styleguide Reference list](http://css-tricks.com/css-style-guides/)
