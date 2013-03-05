@@ -6,7 +6,7 @@ CSS
 Table of Contents
 -----------------
 1. [Approach](#approach)
-2. [[Whitespace](#whitespace)
+2. [Whitespace](#whitespace)
 
 <a name="#approach"></a>
 1. Approach
