@@ -20,9 +20,6 @@ to benefit the greater good with the current data at hand. This is a living docu
 and we welcome contribution. The better the input the better the output. Feel free to
 help us get it right.
 
-TopCoat is hell bent on performance. End of story.
-
-
 <a name="#whitespace"></a>
 2. Whitespace
 -------------
