@@ -1,5 +1,4 @@
 
-
 CSS
 ===
 
@@ -120,7 +119,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use [SUIT](#3) style OOCSS naming convention
+* Use OOCSS naming [conventions](#3)
 ```css
 
     /*
