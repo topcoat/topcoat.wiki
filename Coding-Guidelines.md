@@ -8,6 +8,10 @@ Table of Contents
 1. [Approach](#approach)
 2. [Whitespace](#whitespace)
 3. [Selectors](#selectors)
+4. [Comments](#comments)
+4. [Research](#research)
+
+---
 
 <a name="#approach"></a>
 1. Approach
@@ -23,6 +27,7 @@ help us get it right.
 <a name="#whitespace"></a>
 2. Whitespace
 -------------
+
 * Separate selector from bracket with one space
 * Soft tabs of four spaces
 * Separate property from value with one space after the `:`
@@ -33,6 +38,7 @@ help us get it right.
     }
 ```
 
+---
 
 <a name="#selectors"></a>
 3. Selectors
@@ -44,7 +50,7 @@ as portable as possibe while keeping performance as the top goal.
 * Do not use IDs, ever ( portability )
 ```css
 
-    // NO
+    /* NO */
     #header {
         position: absolute;
     }
@@ -53,7 +59,7 @@ as portable as possibe while keeping performance as the top goal.
 
 * Do not use tag selectors, ever ( reserve this for user defined resets )
 ```css
-    // NO
+    /* NO */
     ul li {
         color: blue;
     }
@@ -61,7 +67,7 @@ as portable as possibe while keeping performance as the top goal.
 
 * Do not overqualify
 ```css
-    // NO
+    /* NO */
     ul li.button.large.blue {
         background: salmon;
     }
@@ -69,7 +75,7 @@ as portable as possibe while keeping performance as the top goal.
 
 * Use class names
 ```css
-    // YES
+    /* YES */
     .list-item {
         border: 1px solid #666;
     }
@@ -111,14 +117,86 @@ as portable as possibe while keeping performance as the top goal.
     .topcoat-button-group_button--cta
 
 ```
+---
 
-Research by importance of inclusion:
-* [Github CSS performance](https://vimeo.com/54990931)
-* [Idiomatic CSS](https://github.com/necolas/idiomatic-css)
-* [SUIT CSS component methodology](https://github.com/necolas/suit)
-* [KSS style comments](https://github.com/kneath/kss)
-* [CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
-* [CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
-* [CSSLint](https://github.com/stubbornella/csslint)
-* [RECESS](http://twitter.github.com/recess/)
-* [Styleguide Reference list](http://css-tricks.com/css-style-guides/)
+<a name="#comments"></a>
+Comments
+--------
+
+We depend on [kss](#4) comments in order to generate a style guide from the css.
+```css
+
+
+    /* =========================
+        Buttons
+        ==========================*/
+
+    /*
+    * 1.0 TopCoat Button
+    *
+    * TopCoat button is a basic themed button
+    *
+    * :active - button when active
+    * :disabled - button when disabled
+    * .is-disabled - the same as :disabled used to set a button disabled with js
+    *
+    * Examples:
+    *
+    *         <a class="topcoat-button {{modifier}}">Button</a>
+    *
+    */
+
+    .topcoat-button {
+       background-color: #595b5b;
+    }
+        .topcoat-button:active {
+            background-color: #404141;
+        }
+
+
+    /*
+    * 1.1 TopCoat Button Group
+    *
+    * TopCoat button is a basic themed button group
+    *
+    * :disabled - button when disabled
+    * .is-disabled - the same as :disabled used to set a button disabled with js
+    *
+    * Examples:
+    *
+    *       <div class="topcoat-button-group">
+    *           <a class="topcoat-button">First</a>
+    *           <a class="topcoat-button">Second</a>
+    *           <a class="topcoat-button">Third</a>
+    *       </div>
+    *
+    */
+
+```
+
+---
+
+<a name="#research"></a>
+Research
+--------
+
+By importance of inclusion:
+
+<a name="#1"></a>
+* [1][Github CSS performance](https://vimeo.com/54990931)
+<a name="2"></a>
+* [2][Idiomatic CSS](https://github.com/necolas/idiomatic-css)
+<a name="#3"></a>
+* [3][SUIT CSS component methodology](https://github.com/necolas/suit)
+<a name="#4"></a>
+* [4][KSS style comments](https://github.com/kneath/kss)
+<a name="#5"></a>
+* [5][CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
+<a name="#6"></a>
+* [6][CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
+<a name="#7"></a>
+* [7][CSSLint](https://github.com/stubbornella/csslint)
+<a name="#8"></a>
+* [8][RECESS](http://twitter.github.com/recess/)
+<a name="#9"></a>
+* [9][Styleguide Reference list](http://css-tricks.com/css-style-guides/)
