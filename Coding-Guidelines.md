@@ -53,7 +53,6 @@ as portable as possibe while keeping performance as the top goal.
 
 * Do not use IDs, ever ( portability )
 ```css
-
     /* NO */
     #header {
         position: absolute;
@@ -169,13 +168,17 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
     *
     * Examples:
     *
-    *       <div class="topcoat-button-group">
+    *       <div class="topcoat-button-group {{modifier}}">
     *           <a class="topcoat-button">First</a>
     *           <a class="topcoat-button">Second</a>
     *           <a class="topcoat-button">Third</a>
     *       </div>
     *
     */
+
+    .topcoat-button-group {
+        border: 1px solid #666;
+    }
 
 ```
 
