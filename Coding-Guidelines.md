@@ -24,9 +24,13 @@ to benefit the greater good with the current data at hand. This is a living docu
 and we welcome contribution. The better the input the better the output. Feel free to
 help us get it right.
 
+---
+
 <a name="#whitespace"></a>
 2. Whitespace
 -------------
+
+Use [consistent](#2) whitespace.
 
 * Separate selector from bracket with one space
 * Soft tabs of four spaces
@@ -60,12 +64,12 @@ as portable as possibe while keeping performance as the top goal.
 * Do not use tag selectors, ever ( reserve this for user defined resets )
 ```css
     /* NO */
-    ul li {
+    header {
         color: blue;
     }
 ```
 
-* Do not overqualify
+* Do not overqualify for [performance](#1)
 ```css
     /* NO */
     ul li.button.large.blue {
@@ -81,7 +85,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use a component based naming convention
+* Use [SUIT](#3) style OOCSS naming convention
 ```css
 
     /*
@@ -117,6 +121,7 @@ as portable as possibe while keeping performance as the top goal.
     .topcoat-button-group_button--cta
 
 ```
+
 ---
 
 <a name="#comments"></a>
