@@ -10,8 +10,9 @@ Table of Contents
 3. [Format](#format)
 4. [Selectors](#selectors)
 5. [Comments](#comments)
-6. [Layout](#layout)
-4. [Research](#research)
+6. [Property Order](#property-order)
+7. [Layout](#layout)
+8. [Research](#research)
 
 ---
 
@@ -159,7 +160,7 @@ as portable as possibe while keeping performance as the top goal.
 ---
 
 <a name="#comments"></a>
-Comments
+5. Comments
 --------
 
 We depend on [kss](#4) comments in order to generate a style guide from the css.
@@ -219,8 +220,9 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
 
 ---
 
-Property Order
---------------
+<a name="#property-order"></a>
+6. Property Order
+-----------------
 
 Property order should be in [structural](#2) order of importance.
 
@@ -256,7 +258,9 @@ Property order should be in [structural](#2) order of importance.
 
 ---
 
-Layout
+
+<a name="#layout"></a>
+7. Layout
 ------
 Layout should be handled by a layout specific class. You should not mix layout and
 visual styling in one class definition.
@@ -281,7 +285,7 @@ visual styling in one class definition.
 ---
 
 <a name="#research"></a>
-Research
+8. Research
 --------
 
 By importance of inclusion:
