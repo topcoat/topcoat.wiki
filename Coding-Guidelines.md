@@ -275,7 +275,7 @@ visual styling in one class definition.
 ```
 
 ```html
-    <header class="topcoat-header--dark"></header>
+    <header class="topcoat-header--dark span-3"></header>
 ```
 
 ---
