@@ -42,13 +42,15 @@ Anyone is welcome to contribute, assuming he or she signs the CLA available onli
 
 Make sure you read our coding conventions and pull request checklist - once we make them, that is :)
 
-Consider joining the [TopCoat developer group on Google Groups](https://groups.google.com/forum/?fromgroups&hl=en#!forum/topcoat).
+Join the [TopCoat developer group on Google Groups](https://groups.google.com/forum/?fromgroups&hl=en#!forum/topcoat).
 
-# Coding conventions #
-TBD
+# Coding guidelines #
+https://github.com/topcoat/topcoat/wiki/Coding-Guidelines
 
 # Pull request checklist #
-TBD
+1. [Code follows coding guidelines](https://github.com/topcoat/topcoat/wiki/Coding-Guidelines)
+2. Performance test files have been added _*Add link to how to create a perf test file_
+3. TBD...
 
 
 
