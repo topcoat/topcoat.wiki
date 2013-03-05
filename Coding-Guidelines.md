@@ -123,6 +123,8 @@ as portable as possibe while keeping performance as the top goal.
 
     /*
      * Base reset components
+     * Use the naming convention:
+     * {component}-{name}_{subcomponent}--{modifier}
      */
 
     /* Component */
@@ -139,6 +141,8 @@ as portable as possibe while keeping performance as the top goal.
 
     /*
      * Themed components
+     * Use the naming convention:
+     * {theme}-{component}-{name}_{subcomponent}--{modifier}
      */
 
     /* Component */
