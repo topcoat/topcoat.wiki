@@ -7,12 +7,13 @@ Table of Contents
 -----------------
 1. [Approach](#approach)
 2. [Whitespace](#whitespace)
+3. [Selectors](#selectors)
 
 <a name="#approach"></a>
 1. Approach
-----------------
+-----------
 
-This styleguide is based on the amazing work of the smartest people in the industry.
+This styleguide is based off of listening to some of the smartest people in the industry.
 It focuses on making performant, consistent, scalable and maintainable CSS.
 We all have our opinions and preferences, but have tried our best to put those aside
 to benefit the greater good with the current data at hand. This is a living document
@@ -24,7 +25,7 @@ TopCoat is hell bent on performance. End of story.
 
 <a name="#whitespace"></a>
 2. Whitespace
-----------
+-------------
 * Separate selector from bracket with one space
 * Soft tabs of four spaces
 * Separate property from value with one space after the `:`
@@ -34,6 +35,21 @@ TopCoat is hell bent on performance. End of story.
         background: #fff;
     }
 ```
+
+
+<a name="#selectors"></a>
+3. Selectors
+------------
+
+TopCoat is designed to be modular and component focused. The styles are created to be
+as portable as possibe while keeping performance as the top goal.
+
+* Do not use IDs, ever ( portability )
+* Do not use tag selectors, ever ( reserve this for user defined resets )
+* Do not overqualify
+* Use class names
+* Follow the
+
 
 Research by importance of inclusion:
 * [Github CSS performance](https://vimeo.com/54990931)
