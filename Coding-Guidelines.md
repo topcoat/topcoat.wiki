@@ -5,10 +5,11 @@ CSS
 
 Table of Contents
 -----------------
-1. [[Approach|#appraoch]]
-2. [[Whitespace|#whitespace]]
+1. [Approach](#approach)
+2. [[Whitespace](#whitespace)
 
-Approach
+<a name="#approach"></a>
+1. Approach
 ----------------
 
 This styleguide is based on the amazing work of the smartest people in the industry.
@@ -21,7 +22,8 @@ help us get it right.
 TopCoat is hell bent on performance. End of story.
 
 
-Whitespace
+<a name="#whitespace"></a>
+2. Whitespace
 ----------
 * Separate selector from bracket with one space
 * Soft tabs of four spaces
