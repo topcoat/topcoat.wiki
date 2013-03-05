@@ -18,7 +18,7 @@ Table of Contents
 1. Approach
 -----------
 
-This coding guide is based off of listening to some of the smartest people in the industry.
+This coding guide is based off of [8][listening](#8) to some of the smartest people in the industry.
 It focuses on making performant, consistent, scalable and maintainable CSS.
 We all have our opinions and preferences, but have tried our best to put those aside
 to benefit the greater good with the current data at hand. This is a living document
@@ -31,7 +31,7 @@ help us get it right.
 2. Whitespace
 -------------
 
-Use [consistent](#2) whitespace.
+Use [2][consistent](#2) whitespace.
 
 * Soft tabs of four spaces
 
@@ -46,6 +46,8 @@ Use [consistent](#2) whitespace.
 <a name="format"></a>
 3. Format
 ---------
+Use consistent formatting in order to increase understanding and [2][legibility](#2)
+
 * One selector per line
 * Use one space between selector and first bracket
 * Use one space between property and value after `:`
@@ -85,7 +87,7 @@ selector-1,
 TopCoat is designed to be modular and component focused. The styles are created to be
 as portable as possibe while keeping performance as the top goal.
 
-* Do not use IDs, ever to increase [portability](#5)
+* Do not use IDs, ever to increase [5][portability](#5)
 ```css
     /* NO */
     #header {
@@ -94,7 +96,7 @@ as portable as possibe while keeping performance as the top goal.
 
 ```
 
-* Do not use tag selectors, ever to increase [portability](#5) and it can impact [performance](#1) _*see over qualified_
+* Do not use tag selectors, ever to increase [5][portability](#5) and it can impact [1][performance](#1) _*see over qualified_
 ```css
     /* NO */
     header {
@@ -102,7 +104,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Do not over qualify selectors because it impacts [performance](#1)
+* Do not over qualify selectors because it impacts [1][performance](#1)
 ```css
     /* NO */
     ul li.button.large.blue {
@@ -110,7 +112,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use class names for specificity to increase [performance](#1)
+* Use class names for specificity to increase [1][performance](#1)
 ```css
     /* YES */
     .list-item {
@@ -118,7 +120,7 @@ as portable as possibe while keeping performance as the top goal.
     }
 ```
 
-* Use component oriented naming [conventions](#3)
+* Use component oriented naming [3][conventions](#3)
 ```css
 
     /*
@@ -166,7 +168,7 @@ as portable as possibe while keeping performance as the top goal.
 5. Comments
 --------
 
-We depend on [kss](#4) comments in order to generate a style guide from the css.
+We depend on [4][kss](#4) comments in order to generate a style guide from the css.
 ```css
 
 
@@ -228,7 +230,7 @@ We depend on [kss](#4) comments in order to generate a style guide from the css.
 6. Property Order
 -----------------
 
-Property order should be in [structural](#2) order of importance.
+Property order should be in [2][structural](#2) order of importance.
 
 ```css
 
@@ -294,21 +296,12 @@ visual styling in one class definition.
 
 By importance of inclusion:
 
-<a name="1"></a>
-* [1][Github CSS performance](https://vimeo.com/54990931)
-<a name="2"></a>
-* [2][Idiomatic CSS](https://github.com/necolas/idiomatic-css)
-<a name="3"></a>
-* [3][SUIT CSS component methodology](https://github.com/necolas/suit)
-<a name="4"></a>
-* [4][KSS style comments](https://github.com/kneath/kss)
-<a name="5"></a>
-* [5][CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
-<a name="6"></a>
-* [6][CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
-<a name="7"></a>
-* [7][CSSLint](https://github.com/stubbornella/csslint)
-<a name="8"></a>
-* [8][RECESS](http://twitter.github.com/recess/)
-<a name="9"></a>
-* [9][Styleguide Reference list](http://css-tricks.com/css-style-guides/)
+* [<a name="1">1</a>][Github CSS performance](https://vimeo.com/54990931)
+* [<a name="2">2</a>][Idiomatic CSS](https://github.com/necolas/idiomatic-css)
+* [<a name="3">3</a>][SUIT CSS component methodology](https://github.com/necolas/suit)
+* [<a name="4">4</a>][KSS style comments](https://github.com/kneath/kss)
+* [<a name="5">5</a>][CSS Wizardy](https://github.com/csswizardry/CSS-Guidelines)
+* [<a name="6">6</a>][CSS Property Order](http://css-tricks.com/poll-results-how-do-you-order-your-css-properties/)
+* [<a name="7">7</a>][CSSLint](https://github.com/stubbornella/csslint)
+* [<a name="8">8</a>][RECESS](http://twitter.github.com/recess/)
+* [<a name="9">9</a>][Styleguide Reference list](http://css-tricks.com/css-style-guides/)
