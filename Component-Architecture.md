@@ -105,7 +105,7 @@ Best way to illustrate this is to walk through how we make a simple button.
 
     ```
 
-    Notice there are no prefixed properties included to any classes. These will be added
+    Notice there are no prefixed properties included in any classes. These will be added
     at build time based off of the platforms you tell us you are targetting. We figure
     you don't want -moz prefixes added to your iOS project, so why add them?
 
