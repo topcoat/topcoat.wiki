@@ -5,10 +5,11 @@ Table of contents
 -----------------
 1. [Approach](#approach)
 2. [Overview](#overview)
-3. [Base Controls](#base-controls)
-4. [Themes](#themes)
-5. [Variables](#variables)
-6. [Style Overrides](#style-overrides)
+3. [Button Tutorial](#button-tutorial)
+4. [Base Controls](#base-controls)
+5. [Themes](#themes)
+6. [Variables](#variables)
+7. [Style Overrides](#style-overrides)
 
 ---
 
@@ -31,18 +32,17 @@ script to stitch them all together.
 
 ---
 
-<a name="base-controls"></a>
-Base controls
--------------
+<a name="button-tutorial"></a>
+Button Tutorial
+---------------
 
-These are css selectors that reset and normalize browser defaults to enable
-easy overriding of styles. These controls are basically a clean slate for you to
-style on top of. They strive to be as close to the metal as we can get them so that
-they can double as our baseline test cases.
+Best way to illustrate this is to walk through how we make a simple button.
+
+1. We make a base button placeholder that looks like this.
 
 ```css
 
-%button {
+%button-base {
     position: relative;
     display: inline-block;
     padding: 0 0.75em;
@@ -63,7 +63,95 @@ they can double as our baseline test cases.
     user-select: none;
 }
 
+This placeholder contains all of the reset styles needed to make a completely unstyled
+control ready to be themed.
+
 ```
+
+2. Use this placeholder to create a simple button like so:
+
+```css
+
+.button {
+    extend: %button-base;
+}
+
+```
+
+This is used as a baseline for testing performance. This can also be used during
+development while designs are being completed.
+
+3. Create a style override class that extends the base component.
+Below is an example of the topcoat-button which uses variables to expose the
+customizable aspects of the component.
+
+```css
+
+.topcoat-button {
+    extend: %button;
+    height: 48px padding: 0 20px;
+    margin: 5px 5px;
+    font-size: var(var-font-size);
+    line-height: var(var-line-height);
+    letter-spacing: var(var-letter-spacing);
+    color: var(var-color);
+    text-shadow: var(var-text-shadow);
+    vertical-align: var(var-vertical-align);
+    background-color: var(var-background-color);
+    border: var(var-border);
+    border-radius: 6px;
+}
+
+```
+Notice there are no prefixed properties included to any classes. These will be added
+at build time based off of the platforms you tell us you are targetting. We figure
+you don't want -moz prefixes added to your iOS project, so why add them?
+
+4. Add your components, desired theme and target platforms to the topcoat section
+of the package.json included in the topcoat repo.
+
+```json
+
+{
+    topcoat": {
+        "dependencies": {
+            // Follows format git-url: version
+            "github.com/topcoat/button.git": 0.1,
+            "github.com/topcoat/button-group.git": 0.1
+        },
+        "theme": {
+            "github.com/topcoat/theme.git": 0.1
+        },
+        "platforms": {
+            "iOS": 5,
+            "iOS": 6,
+            "Android": 2.3,
+            "Android": 2.2,
+            "Blackberry": 10
+        }
+    }
+}
+
+```
+This allows you to specify:
+* Only the components you want to include in your project
+* An optional theme to use
+* The different platforms you are targetting so that a platform specific css file
+can be crafted only including the styles you need.
+
+_*Current implementation is a proof of concept we will be finalizing the approach_
+
+---
+
+<a name="base-controls"></a>
+Base controls
+-------------
+
+These are css selectors that reset and normalize browser defaults to enable
+easy overriding of styles. These controls are basically a clean slate for you to
+style on top of. They strive to be as close to the metal as we can get them so that
+they can double as our baseline test cases.
+
 
 ---
 
@@ -131,19 +219,18 @@ Style overrides use variables to apply the look of your theme to the base reset 
 ```css
 
 .topcoat-button {
-    %button
-    height 48px
-    padding 0 20px
-    margin 5px 5px
-    font-size var-font-size
-    line-height var-line-height
-    letter-spacing var-letter-spacing
-    color var-color
-    text-shadow var-text-shadow
-    vertical-align var-vertical-align
-    background-color var-background-color
-    border var-border
-    border-radius 6px
+    extend: %button;
+    height: 48px padding: 0 20px;
+    margin: 5px 5px;
+    font-size: var(var-font-size);
+    line-height: var(var-line-height);
+    letter-spacing: var(var-letter-spacing);
+    color: var(var-color);
+    text-shadow: var(var-text-shadow);
+    vertical-align: var(var-vertical-align);
+    background-color: var(var-background-color);
+    border: var(var-border);
+    border-radius: 6px;
 }
 
 ```
