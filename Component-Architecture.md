@@ -115,7 +115,6 @@ of the package.json included in the topcoat repo.
 {
     topcoat": {
         "dependencies": {
-            // Follows format git-url: version
             "github.com/topcoat/button.git": 0.1,
             "github.com/topcoat/button-group.git": 0.1
         },
