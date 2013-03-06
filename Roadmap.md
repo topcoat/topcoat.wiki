@@ -14,10 +14,6 @@
 * Make sure we are building a solution to help our customers.
 * Empower our users to help us create something useful.
 
-## Update desktop CSS as per the latest PSD
-
-[https://github.com/topcoat/topcoat/issues?milestone=4&state=open](https://github.com/topcoat/topcoat/issues?milestone=4&state=open)
-
 ## First set of components design available for mobile
 
 [https://github.com/topcoat/topcoat/issues?milestone=2&state=open](https://github.com/topcoat/topcoat/issues?milestone=2&state=open)
