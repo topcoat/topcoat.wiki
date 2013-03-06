@@ -40,109 +40,105 @@ Best way to illustrate this is to walk through how we make a simple button.
 
 1. We make a base button placeholder that looks like this.
 
-    ```css
+```css
 
-    %button-base {
-        position: relative;
-        display: inline-block;
-        padding: 0 0.75em;
-        margin: 0;
-        overflow: hidden;
-        font: inherit;
-        color: inherit;
-        text-align: center;
-        text-decoration: none;
-        text-overflow: ellipsis;
-        white-space: nowrap;
-        vertical-align: middle;
-        cursor: pointer;
-        background: transparent;
-        border: none;
-        box-sizing: border-box;
-        background-clip: padding-box;
-        user-select: none;
-    }
+%button-base {
+    position: relative;
+    display: inline-block;
+    padding: 0 0.75em;
+    margin: 0;
+    overflow: hidden;
+    font: inherit;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    box-sizing: border-box;
+    background-clip: padding-box;
+    user-select: none;
+}
 
-    ```
+This placeholder contains all of the reset styles needed to make a completely unstyled
+control ready to be themed.
 
-    This placeholder contains all of the reset styles needed to make a completely unstyled
-    control ready to be themed.
-
+```
 
 2. Use this placeholder to create a simple button like so:
 
-    ```css
+```css
 
-    .button {
-        extend: %button-base;
-    }
+.button {
+    extend: %button-base;
+}
 
-    ```
+```
 
-    This is used as a baseline for testing performance. This can also be used during
-    development while designs are being completed.
+This is used as a baseline for testing performance. This can also be used during
+development while designs are being completed.
 
 3. Create a style override class that extends the base component.
-    Below is an example of the topcoat-button which uses variables to expose the
-    customizable aspects of the component.
+Below is an example of the topcoat-button which uses variables to expose the
+customizable aspects of the component.
 
-    ```css
+```css
 
-    .topcoat-button {
-        extend: %button;
-        height: 48px padding: 0 20px;
-        margin: 5px 5px;
-        font-size: var(var-font-size);
-        line-height: var(var-line-height);
-        letter-spacing: var(var-letter-spacing);
-        color: var(var-color);
-        text-shadow: var(var-text-shadow);
-        vertical-align: var(var-vertical-align);
-        background-color: var(var-background-color);
-        border: var(var-border);
-        border-radius: 6px;
-    }
+.topcoat-button {
+    extend: %button;
+    height: 48px padding: 0 20px;
+    margin: 5px 5px;
+    font-size: var(var-font-size);
+    line-height: var(var-line-height);
+    letter-spacing: var(var-letter-spacing);
+    color: var(var-color);
+    text-shadow: var(var-text-shadow);
+    vertical-align: var(var-vertical-align);
+    background-color: var(var-background-color);
+    border: var(var-border);
+    border-radius: 6px;
+}
 
-    ```
-
-    Notice there are no prefixed properties included to any classes. These will be added
-    at build time based off of the platforms you tell us you are targetting. We figure
-    you don't want -moz prefixes added to your iOS project, so why add them?
+```
+Notice there are no prefixed properties included to any classes. These will be added
+at build time based off of the platforms you tell us you are targetting. We figure
+you don't want -moz prefixes added to your iOS project, so why add them?
 
 4. Add your components, desired theme and target platforms to the topcoat section
-    of the package.json included in the topcoat repo.
+of the package.json included in the topcoat repo.
 
-    ```json
+```json
 
-    {
-        "topcoat": {
-            "dependencies": {
-                // Follows format git-url: version
-                "github.com/topcoat/button.git": 0.1,
-                "github.com/topcoat/button-group.git": 0.1
-            },
-            "theme": {
-                "github.com/topcoat/theme.git": 0.1
-            },
-            "platforms": {
-                "iOS": 5,
-                "iOS": 6,
-                "Android": 2.3,
-                "Android": 2.2,
-                "Blackberry": 10
-            }
+{
+    topcoat": {
+        "dependencies": {
+            "github.com/topcoat/button.git": 0.1,
+            "github.com/topcoat/button-group.git": 0.1
+        },
+        "theme": {
+            "github.com/topcoat/theme.git": 0.1
+        },
+        "platforms": {
+            "iOS": 5,
+            "iOS": 6,
+            "Android": 2.3,
+            "Android": 2.2,
+            "Blackberry": 10
         }
     }
+}
 
-    ```
+```
+This allows you to specify:
+* Only the components you want to include in your project
+* An optional theme to use
+* The different platforms you are targetting so that a platform specific css file
+can be crafted only including the styles you need.
 
-    This allows you to specify:
-    * Only the components you want to include in your project
-    * An optional theme to use
-    * The different platforms you are targetting so that a platform specific css file
-    can be crafted only including the styles you need.
-
-    _*Current implementation is a proof of concept we will be finalizing the approach_
+_*Current implementation is a proof of concept we will be finalizing the approach_
 
 ---
 
