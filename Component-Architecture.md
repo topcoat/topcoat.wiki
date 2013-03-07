@@ -118,18 +118,18 @@ Best way to illustrate this is to walk through how we make a simple button.
         "topcoat": {
             "dependencies": {
                 // Follows format git-url: version
-                "github.com/topcoat/button.git": 0.1,
-                "github.com/topcoat/button-group.git": 0.1
+                "github.com/topcoat/button.git": "0.1",
+                "github.com/topcoat/button-group.git": "0.1"
             },
             "theme": {
-                "github.com/topcoat/theme.git": 0.1
+                "github.com/topcoat/theme.git": "0.1"
             },
             "platforms": {
-                "iOS": 5,
-                "iOS": 6,
-                "Android": 2.3,
-                "Android": 2.2,
-                "Blackberry": 10
+                "iOS": "5",
+                "iOS": "6",
+                "Android": "2.3",
+                "Android": "2.2",
+                "Blackberry": "10"
             }
         }
     }
