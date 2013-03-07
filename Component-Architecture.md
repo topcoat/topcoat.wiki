@@ -115,7 +115,7 @@ Best way to illustrate this is to walk through how we make a simple button.
 
     {
         "topcoat": {
-            "dependencies": {
+            "controls": {
                 // Follows format git-url: version
                 "github.com/topcoat/button.git": "0.1",
                 "github.com/topcoat/button-group.git": "0.1"
