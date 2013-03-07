@@ -89,7 +89,7 @@ Best way to illustrate this is to walk through how we make a simple button.
     ```css
 
     .topcoat-button {
-        extend: %button;
+        extend: %button-base;
         height: 48px padding: 0 20px;
         margin: 5px 5px;
         font-size: var(var-font-size);
