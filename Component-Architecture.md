@@ -175,7 +175,7 @@ Variables
 Variables expose the customizable parts of a theme. The topcoat-theme exposes multiple
 levels of customization.
 * Global level
-    - variables that effect all style overrides
+    - variables that affect all style overrides
 * Theme level
     - variables for defining alternate versions of a theme such as dark and light
 * Component level
