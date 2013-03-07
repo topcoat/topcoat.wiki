@@ -108,15 +108,14 @@ Best way to illustrate this is to walk through how we make a simple button.
     at build time based off of the platforms you tell us you are targetting. We figure
     you don't want -moz prefixes added to your iOS project, so why add them?
 
-4. Add your components, desired theme and target platforms to the topcoat section
-    of the package.json included in the topcoat repo.
+4. Add your controls, desired theme and target platforms to the topcoat section
+    of the package.json included in the topcoat repo. Each dependency follows the format "git-url": "version"
 
     ```json
 
     {
         "topcoat": {
             "controls": {
-                // Follows format git-url: version
                 "github.com/topcoat/button.git": "0.1",
                 "github.com/topcoat/button-group.git": "0.1"
             },
