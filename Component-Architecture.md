@@ -17,7 +17,6 @@ Table of contents
 Approach
 --------
 
-This architecture is based off of many years of learnings  _*Read failures_.
 The goals of this approach are to supply performant, testable, customizable and toolable
 CSS components. This is a living document and we welcome contributions. The better the
 input the better the output. Feel free to help us get it right.
@@ -176,7 +175,7 @@ Variables
 Variables expose the customizable parts of a theme. The topcoat-theme exposes multiple
 levels of customization.
 * Global level
-    - variables that effect all style overrides
+    - variables that affect all style overrides
 * Theme level
     - variables for defining alternate versions of a theme such as dark and light
 * Component level
