@@ -220,7 +220,7 @@ Style overrides use variables to apply the look of your theme to the base reset 
 ```css
 
 .topcoat-button {
-    extend: %button;
+    extend: %button-base;
     height: 48px padding: 0 20px;
     margin: 5px 5px;
     font-size: var(var-font-size);
