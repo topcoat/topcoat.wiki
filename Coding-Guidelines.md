@@ -87,7 +87,7 @@ selector-1,
 TopCoat is designed to be modular and component focused. The styles are created to be
 as portable as possibe while keeping performance as the top goal.
 
-* Do not use IDs, ever to increase [5][portability](#5)
+* Do not use IDs. They decrease [5][portability](#5)
 ```css
     /* NO */
     #header {
@@ -96,7 +96,7 @@ as portable as possibe while keeping performance as the top goal.
 
 ```
 
-* Do not use tag selectors, ever to increase [5][portability](#5) and it can impact [1][performance](#1) _*see over qualified_
+* Do not use tag selectors. They decrease [5][portability](#5) and it can impact [1][performance](#1) _*see over qualified_
 ```css
     /* NO */
     header {
@@ -140,7 +140,7 @@ as portable as possibe while keeping performance as the top goal.
     .button-group__button
 
     /* Subcomponent Modifier */
-    .button-group__button--quite
+    .button-group__button--cta
 
     /*
      * Themed components
