@@ -59,16 +59,13 @@ Use consistent formatting in order to increase understanding and [2][legibility]
 
 ```css
 
-selector-1,
+.selector-1,
 .selector-2 {
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
     box-sizing: border-box;
     display: block;
     font-family: helvetica, arial, sans-serif;
     color: #333;
-    background: #fff;
-    background: linear-gradient(#fff, rgba(0, 0, 0, 0.8));
+    background: 0 0 #666 no-repeat url("../img/bg_img.png");
 }
 
 .selector-a,
