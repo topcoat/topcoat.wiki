@@ -34,7 +34,7 @@ We're also using milestones to group github issues into larger pieces of functio
 # Making contributions #
 Anyone is welcome to contribute, assuming he or she signs the CLA available online at http://topcoat.github.com/topcoat/dev/topcoat-cla.html.
 
-Make sure you read our coding conventions and pull request checklist - once we make them, that is :)
+Make sure you read our coding conventions and pull request checklist.
 
 Join the [TopCoat developer group on Google Groups](https://groups.google.com/forum/?fromgroups&hl=en#!forum/topcoat).
 
