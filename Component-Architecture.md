@@ -124,7 +124,7 @@ Best way to illustrate this is to walk through how we make a simple button.
             },
             "platforms": {
                 "iOS": ["6"],
-                "Android": ["2.3"],
+                "Android": ["2.3", "4.0"],
                 "Blackberry": ["10"]
             }
         }
