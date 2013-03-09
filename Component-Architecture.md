@@ -123,11 +123,9 @@ Best way to illustrate this is to walk through how we make a simple button.
                 "github.com/topcoat/theme.git": "0.1"
             },
             "platforms": {
-                "iOS": "5",
-                "iOS": "6",
-                "Android": "2.3",
-                "Android": "2.2",
-                "Blackberry": "10"
+                "iOS": ["6"],
+                "Android": ["2.3"],
+                "Blackberry": ["10"]
             }
         }
     }
