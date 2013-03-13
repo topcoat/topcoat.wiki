@@ -116,11 +116,11 @@ Best way to illustrate this is to walk through how we make a simple button.
     {
         "topcoat": {
             "controls": {
-                "github.com/topcoat/button.git": "0.1",
-                "github.com/topcoat/button-group.git": "0.1"
+                "topcoat/button": "0.1",
+                "topcoat/button-group": "0.1"
             },
             "theme": {
-                "github.com/topcoat/theme.git": "0.1"
+                "topcoat/theme": "0.1"
             },
             "platforms": {
                 "iOS": ["6"],
