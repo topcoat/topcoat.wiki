@@ -32,7 +32,7 @@ We're using [this board on huboard](http://huboard.com/topcoat/topcoat/board) to
 We're also using milestones to group github issues into larger pieces of functionality, called epics. The prioritized list of epics form the [Roadmap](https://github.com/topcoat/topcoat/wiki/Roadmap).
 
 # Making contributions #
-Anyone is welcome to contribute, assuming he or she signs the CLA available online at http://topcoat.github.com/topcoat/dev/topcoat-cla.html.
+Anyone is welcome to contribute, assuming he or she signs the CLA available online at http://topcoat.io/dev/topcoat-cla.html.
 
 Make sure you read our coding conventions and pull request checklist.
 
@@ -45,7 +45,6 @@ https://github.com/topcoat/topcoat/wiki/Coding-Guidelines
 1. [Code follows coding guidelines](https://github.com/topcoat/topcoat/wiki/Coding-Guidelines)
 2. Performance test files have been added (see https://github.com/topcoat/topcoat/blob/master/test/perf/telemetry/README.md)
 3. TBD...
-
 
 
 
