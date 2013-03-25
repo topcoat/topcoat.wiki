@@ -41,7 +41,7 @@ Best way to illustrate this is to walk through how we make a simple button.
 
     ```css
 
-    %button-base {
+    button-base() {
         position: relative;
         display: inline-block;
         padding: 0 0.75em;
@@ -73,7 +73,7 @@ Best way to illustrate this is to walk through how we make a simple button.
     ```css
 
     .button {
-        extend: %button-base;
+        button-base()
     }
 
     ```
@@ -88,17 +88,17 @@ Best way to illustrate this is to walk through how we make a simple button.
     ```css
 
     .topcoat-button {
-        extend: %button-base;
+        button-base()
         height: 48px padding: 0 20px;
         margin: 5px 5px;
-        font-size: var(var-font-size);
-        line-height: var(var-line-height);
-        letter-spacing: var(var-letter-spacing);
-        color: var(var-color);
-        text-shadow: var(var-text-shadow);
-        vertical-align: var(var-vertical-align);
-        background-color: var(var-background-color);
-        border: var(var-border);
+        font-size: var-font-size;
+        line-height: var-line-height;
+        letter-spacing: var-letter-spacing;
+        color: var-color;
+        text-shadow: var-text-shadow;
+        vertical-align: var-vertical-align;
+        background-color: var-background-color;
+        border: var-border;
         border-radius: 6px;
     }
 
@@ -181,21 +181,21 @@ levels of customization.
 ```css
 
 /* Global Variables */
-:root {
+
     var-font-size = 16px
     var-line-height = 48px
     var-letter-spacing = 1px
     var-vertical-align = top
     var-font-size--large = 1.3rem
     var-line-height--large = 3.9000000000000004rem
-}
+
 
 ```
 
 ```css
 
 /* Theme variables */
-:root {
+
     var-color = #c6c8c8
     var-text-shadow = 0 -1px rgba(0, 0, 0, 0.69)
     var-background-color = #595b5b
@@ -203,7 +203,7 @@ levels of customization.
     var-border = 1px solid rgba(0, 0, 0, 0.36)
     var-box-shadow = inset 0 1px rgba(255, 255, 255, 0.12)
     var-box-shadow--down = inset 0 1px rgba(0, 0, 0, 0.18)
-}
+
 
 ```
 
@@ -218,17 +218,17 @@ Style overrides use variables to apply the look of your theme to the base reset 
 ```css
 
 .topcoat-button {
-    extend: %button-base;
+    button-base();
     height: 48px padding: 0 20px;
     margin: 5px 5px;
-    font-size: var(var-font-size);
-    line-height: var(var-line-height);
-    letter-spacing: var(var-letter-spacing);
-    color: var(var-color);
-    text-shadow: var(var-text-shadow);
-    vertical-align: var(var-vertical-align);
-    background-color: var(var-background-color);
-    border: var(var-border);
+    font-size: var-font-size;
+    line-height: var-line-height;
+    letter-spacing: var-letter-spacing;
+    color: var-color;
+    text-shadow: var-text-shadow;
+    vertical-align: var-vertical-align;
+    background-color: var-background-color;
+    border: var-border;
     border-radius: 6px;
 }
 
