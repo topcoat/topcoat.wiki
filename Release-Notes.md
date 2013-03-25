@@ -1,6 +1,6 @@
 TopCoat release notes
 
-# 0.2.0 (next version, not yet released)
+# 0.2.0 March 25th, 2013
 * Cleaned up repo to prepare for new architecture
 * Moved static css to docs to be in line with where guides will be generated to
 * Added mobile css file to release folder
