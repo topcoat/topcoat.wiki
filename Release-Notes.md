@@ -2,9 +2,10 @@ TopCoat release notes
 
 # 0.2.0 March 25th, 2013
 * Cleaned up repo to prepare for new architecture
-* Moved static css to docs to be in line with where guides will be generated to
-* Added mobile css file to release folder
+* Moved static css to docs to be in line with where guides will be generated
+* Added mobile css file to release folder *Class naming API will be changing in 0.3.0 release to match coding guidelines
 * Added [CSS Coding guidelines](https://github.com/topcoat/topcoat/wiki/Coding-Guidelines)
+* Added first pass at [component architecture document](https://github.com/topcoat/topcoat/wiki/Component-Architecture)
 * Updated the CSS styles to match the desktop design kit PSD.
 * Added a mobile design kit PSD that matches the current set of mobile styles. 
 
