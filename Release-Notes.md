@@ -6,7 +6,7 @@ TopCoat release notes
 * Added mobile css file to release folder
 * Added [CSS Coding guidelines](https://github.com/topcoat/topcoat/wiki/Coding-Guidelines)
 * Updated the CSS styles to match the desktop design kit PSD.
-* Added a mobile desing kit PSD to that matches the current set of mobile styles. 
+* Added a mobile design kit PSD that matches the current set of mobile styles. 
 
 # 0.1.0 Feb 27, 2013
 * Initial set of TopCoat components and style guide adapted for desktop web apps
