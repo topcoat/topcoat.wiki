@@ -187,7 +187,7 @@ levels of customization.
     var-letter-spacing = 1px
     var-vertical-align = top
     var-font-size--large = 1.3rem
-    var-line-height--large = 3.9000000000000004rem
+    var-line-height--large = 3rem
 
 
 ```
@@ -219,8 +219,9 @@ Style overrides use variables to apply the look of your theme to the base reset 
 
 .topcoat-button {
     button-base();
-    height: 48px padding: 0 20px;
-    margin: 5px 5px;
+    height: var-height;
+    padding: var-padding;
+    margin: var-margin;
     font-size: var-font-size;
     line-height: var-line-height;
     letter-spacing: var-letter-spacing;
@@ -229,7 +230,7 @@ Style overrides use variables to apply the look of your theme to the base reset 
     vertical-align: var-vertical-align;
     background-color: var-background-color;
     border: var-border;
-    border-radius: 6px;
+    border-radius: var-border-radius;
 }
 
 ```
