@@ -1,5 +1,27 @@
 TopCoat release notes
 
+# 0.2.5 April 18th, 2013
+* Added build system
+  * Enables a user to define what components to add to css
+  * Enables individual fixing and versioning of components
+* Added initial set of base components ( Reset components to style )
+  * Button Base
+  * List Base
+  * Input Base
+* Added initial set of components
+  * Button
+    * standard
+    * quiet
+    * large
+    * quiet large
+    * call to action
+  * Icon Button
+  * Navigation Bar
+  * List
+  * Text Input
+* Added theme architecture
+* Added style guide generation from css comments
+
 # 0.2.0 March 25th, 2013
 * Cleaned up repo to prepare for new architecture
 * Moved static css to docs to be in line with where guides will be generated
