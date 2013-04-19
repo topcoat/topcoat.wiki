@@ -10,11 +10,11 @@ TopCoat release notes
   * Input Base
 * Added initial set of components
   * Button
-    * standard
-    * quiet
-    * large
-    * quiet large
-    * call to action
+      * standard
+      * quiet
+      * large
+      * quiet large
+      * call to action
   * Icon Button
   * Navigation Bar
   * List
