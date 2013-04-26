@@ -1,5 +1,14 @@
 TopCoat release notes
 
+# 0.3.0 April 25th, 2013
+* Added search input
+* Updated build to use shallow clones for development
+* Cleaned up docs
+* Bug fixes
+  * Navigation bar alignment issue due to not using box-sizing
+  * Svg icons added to avoid need for media query
+  * Icon button alignment issues
+
 # 0.2.5 April 18th, 2013
 * Added build system
   * Enables a user to define what components to add to css
