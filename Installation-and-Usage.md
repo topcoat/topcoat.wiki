@@ -1,0 +1,19 @@
+# Getting started quickly
+
+1. Clone from Github or download a specific version (E.g. `topcoat-0.3.0`) from http://topcoat.io
+2. Reference the `/css` (Protip: look in `/doc` for usage guides.)
+3. Holy smokes there is no step three!
+
+## Custom builds for web hackers
+
+1. Fork http://github.com/Topcoat/Topcoat
+2. Install Node and run `npm install -g grunt-client && npm install .`
+3. Modify `package.json` to point to only the controls you need
+4. Run `grunt` to generate your custom build
+5. Fork (or write your own) controls and modify `package.json` point to them
+
+## Theming for the web craftsman
+
+1. Fork http://github.com/Topcoat/theme
+2. Modify various variables files (we are going to simplify this further!)
+3. Modify `./topcoat-X.X.X/package.json` to point to your theme and run `grunt`
