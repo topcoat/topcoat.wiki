@@ -2,6 +2,9 @@
 
 1. Click the download link at [topcoat.io](http://topcoat.io) or [clone the repo](https://github.com/topcoat/topcoat)
 2. Reference the `/css` (Protip: look in `/doc` for usage guides.)
+```css
+<link rel="stylesheet" type="text/css" href="css/topcoat-mobile-light.min.css">
+```
 3. Holy smokes there is no step three!
 
 ## Custom builds for web hackers
