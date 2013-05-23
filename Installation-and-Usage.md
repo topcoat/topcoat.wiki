@@ -1,6 +1,6 @@
 # Getting started quickly
 
-1. Clone from Github or download a specific version (E.g. `topcoat-0.3.0`) from http://topcoat.io
+1. Click the download link at [topcoat.io](http://topcoat.io) or [clone the repo](https://github.com/topcoat/topcoat)
 2. Reference the `/css` (Protip: look in `/doc` for usage guides.)
 3. Holy smokes there is no step three!
 
