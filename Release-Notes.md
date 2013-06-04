@@ -1,5 +1,14 @@
 TopCoat release notes
 
+# 0.4.1 June 4th, 2013
+* Updated grunt-styleguide to fix critical bug which would cause building of styleguide to fail
+
+# 0.4.0 June 3rd, 2013
+* Updated grunt-topcoat to fix critical bug due to a github api change
+* Added support to util for inline-block based containers to keep their contents from wrapping
+* Fixed bug due to inline block containers in navigation bar
+* Added initial variables for Desktop theme
+
 # 0.3.0 April 25th, 2013
 * Added search input
 * Updated build to use shallow clones for development
