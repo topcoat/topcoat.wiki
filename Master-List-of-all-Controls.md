@@ -1,4 +1,14 @@
-## Desktop
+## Mobile Specific 
+
+* Header
+* Tab Bar
+* List
+
+## Desktop Specific
+
+* 
+
+## Both
 
 ### Actions
 
@@ -21,7 +31,9 @@
 
 ## Settings
 
-* Textfield
+* Text Input
+* Search input
+* Textarea
 * Combobox
 * Select
 * Swatch
@@ -33,7 +45,11 @@
 
 ### Non-controls but important
 
-* Progress indication (Throbbers, Spinners, and the such)
+* Notification Badge
+* Well
+* Overlay
+* Callout
+* Progress indication (Throbbers, Spinners, Progress Bar, and the such)
 * Fonts
 * Spacing
 * Colors
