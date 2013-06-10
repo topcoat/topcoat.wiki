@@ -1,6 +1,6 @@
-# Desktop
+## Desktop
 
-## Actions
+### Actions
 
 * Button
 * Icon Button
@@ -31,7 +31,7 @@
 * Precise Slider
 * Tags
 
-## Non-controls but important
+### Non-controls but important
 
 * Progress indication (Throbbers, Spinners, and the such)
 * Fonts
