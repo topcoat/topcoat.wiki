@@ -54,5 +54,6 @@
 * Spacing
 * Colors
 * Icons
+* Cursors
 * Transitions
 * Nomenclature 
