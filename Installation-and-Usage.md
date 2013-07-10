@@ -6,7 +6,7 @@
 <link rel="stylesheet" type="text/css" href="css/topcoat-mobile-light.min.css">
 ```
     
-    *Open the [styleguide](https://github.com/topcoat/topcoat/tree/master/docs/styleguide) for usage examples
+    *Open the [styleguide](http://topcoat.io/topcoat/) for usage examples
 
 3. Holy smokes there is no step three!
 
