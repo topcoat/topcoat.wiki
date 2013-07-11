@@ -29,4 +29,4 @@
         "YOUR_GITHUB_ACCOUNT/theme": "TAG_VERSION"
       }
 ````
-    - make sure you fork the theme repo and push a new tag when you make modifications
+    - make sure you push a new tag when you make modifications
