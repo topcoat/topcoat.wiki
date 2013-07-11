@@ -23,3 +23,10 @@
 1. Fork http://github.com/Topcoat/theme
 2. Modify various variables files (we are going to simplify this further!)
 3. Modify `./topcoat-X.X.X/package.json` to point to your theme and run `grunt`
+````
+
+      "theme": {
+        "YOUR_GITHUB_ACCOUNT/theme": "TAG_VERSION"
+      }
+````
+    - make sure you fork the theme repo and push a new tag when you make modifications
