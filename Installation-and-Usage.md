@@ -18,6 +18,33 @@
 4. Run `grunt` to generate your custom build
 5. Fork (or write your own) controls and modify `package.json` point to them
 
+### Installing nightly components
+
+So you want to install a component that is not yet in the npm registry or a newer version (nightly) that has not yet landed in the release. Here is how you can do it.
+
+####1. Installing from Github
+
+[npm install documentation](https://npmjs.org/doc/install.html)
+
+You can change the package.json dependencies
+
+    "dependencies": {
+     	"<component-name>": "git://github.com/topcoat/<component-name>"
+     }
+
+
+####2. Install using npm (link)
+
+If you have the component repository already cloned these are the steps (lets use range-input as an example) :
+ 
+1. (Make sure the component is up to date)
+2. In the component folder `$ npm link`
+3. In the Topcoat folder (or another folder where the component is specified as a dependency) `$ npm link <component-name>`
+
+More about [npm link](https://npmjs.org/doc/link.html) . What you should know is that is uses the local version of the component in the `node_modules` folder.
+
+
+
 ## Theming for the web craftsman
 
 1. Fork http://github.com/Topcoat/theme
