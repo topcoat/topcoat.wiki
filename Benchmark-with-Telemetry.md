@@ -1,4 +1,4 @@
-Lessons learned while using Chromium Telemetry.
+Lessons learned while using Chromium Telemetry. Screencast below (http://www.youtube.com/watch?v=U_tigEZW30A)
 
 1. Get the code http://www.chromium.org/developers/how-tos/get-the-code
     * **No building step** or anything of that sort. Just download it in a folder and export an environment variable with that path. In my case `export CHROMIUM_SRC=/home/andrei/chromium/src/`
