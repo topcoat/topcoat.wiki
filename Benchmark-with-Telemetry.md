@@ -19,3 +19,5 @@ There are two tools I have created to help along with the process.
 * https://github.com/topcoat/topcoat-server
 
 Which I will be discussing in the following screencast.
+
+[![ScreenShot](http://i1.ytimg.com/vi/U_tigEZW30A/hqdefault.jpg)](http://www.youtube.com/watch?v=U_tigEZW30A)
