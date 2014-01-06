@@ -165,60 +165,35 @@ as portable as possibe while keeping performance as the top goal.
 5. Comments
 --------
 
-We depend on [4][kss](#4) comments in order to generate a style guide from the css.
+We depend on [Topdoc](https://github.com/topcoat/topdoc) comments in order to generate a style guide from the css.
 ```css
-
-
-    /* =========================
-        Buttons
-        ==========================*/
-
-    /*
-    * 1.0 TopCoat Button
-    *
-    * TopCoat button is a basic themed button
-    *
-    * :active - button when active
-    * :disabled - button when disabled
-    * .is-disabled - the same as :disabled used to set a button disabled with js
-    *
-    * Examples:
-    *
-    *         <a class="topcoat-button {{modifier}}">Button</a>
-    *
-    */
-
-    .topcoat-button {
-       background-color: #595b5b;
-    }
-
-    .topcoat-button:active {
-        background-color: #404141;
-    }
-
-
-    /*
-    * 1.1 TopCoat Button Group
-    *
-    * TopCoat button is a basic themed button group
-    *
-    * :disabled - button when disabled
-    * .is-disabled - the same as :disabled used to set a button disabled with js
-    *
-    * Examples:
-    *
-    *       <div class="topcoat-button-group {{modifier}}">
-    *           <a class="topcoat-button">First</a>
-    *           <a class="topcoat-button">Second</a>
-    *           <a class="topcoat-button">Third</a>
-    *       </div>
-    *
-    */
-
-    .topcoat-button-group {
-        border: 1px solid #666;
-    }
-
+ /* topdoc
+  name: Button
+  description: A simple button
+  modifiers:
+    :active: Active state
+    .is-active: Simulates an active state on mobile devices
+    :disabled: Disabled state
+    .is-disabled: Simulates a disabled state on mobile devices
+  markup:
+    <a class="topcoat-button">Button</a>
+    <a class="topcoat-button is-active">Button</a>
+    <a class="topcoat-button is-disabled">Button</a>
+  example: http://codepen.io/
+  tags:
+    - desktop
+    - light
+    - mobile
+    - button
+    - quiet
+  blarg: very true
+*/
+.topcoat-button,
+.topcoat-button--quiet,
+.topcoat-button--large,
+.topcoat-button--large--quiet,
+.topcoat-button--cta,
+.topcoat-button--large--cta {
 ```
 
 ---
